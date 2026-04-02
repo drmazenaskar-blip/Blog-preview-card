@@ -155,8 +155,9 @@ body {
 
 /* ===== Footer Styling ===== */
 .attribution {
-    margin-top: 20px;
-    font-size: 11px;
+    position: absolute; 
+    bottom: 20px;       
+    width: 100%;
     text-align: center;
 }
 
